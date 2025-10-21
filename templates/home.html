@@ -1,0 +1,117 @@
+
+<link rel="stylesheet" href="{{ url_for('static', filename='mycss.css') }}">
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap" rel="stylesheet">
+<div class="home">
+ <div class="wave-container">
+    <img src="{{ url_for('static', filename='images/wave-haikei (4).svg') }}" alt="wave" class="wave">
+  </div>
+<nav class="navbar">
+    <div class="logo-container">
+        <h1 class="logo">mmira</h1>
+        <img src="{{ url_for('static', filename='stickers/s1.png')}}" class="logoimg logo2">
+        <img src="{{ url_for('static', filename='images/exclamation.png')}}" class="logoimg" >
+    <div class="stix-container">
+        <img src="{{ url_for('static', filename='images/img.png')}}" class="sticker s1">
+        <img src="{{ url_for('static', filename='images/img1.png')}}" class="sticker s2">
+        <img src="{{ url_for('static', filename='stickers/s9.png')}}" class="sticker s3">
+        <img src="{{ url_for('static', filename='images/img2.png')}}" class="sticker s4">
+    </div>
+
+    </div>
+    <h2 class="sub">web developer</h2>
+<ul>
+    <li><a href="{{ url_for('home')}}" style="color: #dfb059;">Home</a></li>
+    <li><a href="#aboutme" style="color: #71b97c;">About me</a></li>
+    <li><a href="#contact" style="color: #dd5975;">Contact</a></li>
+    <li><a href="#projects" style="color: #5f71c0;">Projects</a></li>
+    
+</ul>
+</nav>
+
+</div>
+<div id="aboutme">
+<div class="abouts">
+<div class="aboutmetext">
+    <h2>About me</h2>
+    <p>Hi I'm <strong style="color: #dd5975;">Marjorie Pulmones</strong> born in 2005. I'm a goal oriented person with strong interests in coding and designing. Right now i'm continuously learning more about backend development,
+     databases, and user experience.<br>
+     <br>
+    
+    My goal is to grow as a developer who builds website and application not only efficient but also cozy, and enjoyable to use:D</div>
+<div class="aboutimg">
+    <img src="{{ url_for('static', filename='images/me.jpg')}}" class="sticker">
+</div>
+</div>
+</div>
+
+<div class="myinformation">
+
+<div class="information">
+
+        <div class="infocolumn">
+            <h3>Hobbies</h3>
+            <ul>
+                
+                {% for hobby in hobbies %}
+                <li>{{ hobby }}</li>
+                {% endfor %}
+                
+            </ul>
+        </div>
+        
+</div>
+<div class="softwareinfo">
+<div class="software">
+            <h3>Software I Know</h3>
+            <ul>
+                {% for img in software %}
+                <img src="{{ img }}" width="80">
+                {% endfor %}
+            </ul>
+        </div>
+</div>
+
+</div>
+
+<div id="projects">
+    <div class="project-content">
+    <div class="project-text">
+        <h1>My Projects</h1>
+        <p><a href="{{ url_for('projects')}}" style="color: #ffffff;">View Projects</a></p>
+    </section>  
+    
+    <div class="stix-project">
+        <img src="{{ url_for('static', filename='stickers/s3.png')}}" class="stickerproj s3">
+        <img src="{{ url_for('static', filename='stickers/s4.png')}}" class="stickerproj s4">
+        <img src="{{ url_for('static', filename='stickers/s8.png')}}" class="stickerproj s8">
+        <img src="{{ url_for('static', filename='stickers/s15.png')}}" class="stickerproj s15">
+    </div>
+    </div>
+
+</div>
+</div>
+
+<div id="contact">
+
+  <div class="contact-links">
+    <ul>
+      <li>
+        <a href="#"><img src="{{ url_for('static', filename='images/fb.png') }}"> Facebook</a>
+      </li>
+      <li>
+        <a href="#"><img src="{{ url_for('static', filename='images/ig.png') }}"> Instagram</a>
+      </li>
+      <li>
+        <a href="#"><img src="{{ url_for('static', filename='images/gmail.png') }}"> Gmail</a>
+      </li>
+      <li>
+        <a href="#"><img src="{{ url_for('static', filename='images/dc.png') }}"> Discord</a>
+      </li>
+      <li>
+        <a href="#"><img src="{{ url_for('static', filename='images/git.png') }}"> Github</a>
+      </li>
+    </ul>
+  </div>
+
+ 
+</div>

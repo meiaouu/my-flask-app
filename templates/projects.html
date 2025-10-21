@@ -1,0 +1,23 @@
+
+<link rel="stylesheet" href="{{ url_for('static', filename='mycss.css') }}">
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap" rel="stylesheet">
+<div class="home">
+<body>
+ 
+<nav class="navbar">
+    <div class="logo-container">
+        <h1 class="logo">Projects</h1>
+        <img src="{{ url_for('static', filename='stickers/s1.png')}}" class="logoimg logo2">
+        <img src="{{ url_for('static', filename='images/exclamation.png')}}" class="logoimg" >
+
+    </div>
+    <h2 class="sub">uplod soon...</h2>
+<ul>
+    <li><a href="{{ url_for('home')}}" style="color: #dfb059;">Home</a></li>
+    <li><a href="#aboutme" style="color: #71b97c;">About me</a></li>
+    <li><a href="#contact" style="color: #dd5975;">Contact</a></li>
+    <li><a href="#projects" style="color: #5f71c0;">Projects</a></li>
+    
+</ul>
+</nav>
+    </body>

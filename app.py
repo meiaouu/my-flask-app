@@ -12,4 +12,3 @@ def projects():
 
 
 
-app.run(debug=True)
